@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json.openmrs.org/routes.schema.json",
+  "pages": [
+    {
+      "component": "root",
+      "routeRegex": "^amrs-app",
+      "online": true,
+      "offline": true
+    }
+  ]
+}

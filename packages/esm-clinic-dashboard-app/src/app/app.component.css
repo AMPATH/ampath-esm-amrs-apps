@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+}
+
+.nav-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #f4f4f4;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.nav-header h1 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #161616;
+}
+
+.nav-header nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-header a {
+  text-decoration: none;
+  color: #525252;
+  font-weight: 500;
+}
+
+.nav-header a.active {
+  color: #0f62fe;
+}
+
+.view-context {
+  padding: 0.5rem 1.5rem;
+  font-size: 0.85rem;
+  background: #edf5ff;
+  color: #0043ce;
+  display: inline-flex;
+  gap: 0.35rem;
+}
+
+.view-context .label {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.content {
+  padding: 1.5rem;
+}
+

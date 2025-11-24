@@ -1,0 +1,11 @@
+<header class="nav-header">
+  <h1>Clinic Dashboard</h1>
+  <nav>
+    <a routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+    <a routerLink="/reports" routerLinkActive="active">Reports</a>
+  </nav>
+</header>
+
+<main class="content">
+  <router-outlet></router-outlet>
+</main>
